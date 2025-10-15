@@ -267,6 +267,5 @@ The product database uses a JSON structure for simplicity but can easily scale t
 
 
 
-⭐ If you find this project useful, please consider giving it a star!
+⭐ Radha Agarwal (22BSA10089)
 
-**Made with ❤️ for the [Company Name] Technical Assessment**
